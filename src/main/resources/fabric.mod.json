@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "qinglan_renderer",
+  "name": "清岚 · Metal Renderer",
+  "version": "1.2.1+mc26.3",
+  "description": "Apple Silicon native Metal renderer and lighting with voxel sunlight, ambient occlusion and bloom.",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "dev.qinglan.metal.QinglanMetal"
+    ]
+  },
+  "mixins": [
+    "qinglan-metal.mixins.json"
+  ],
+  "depends": {
+    "minecraft": "26.3",
+    "java": ">=25",
+    "fabricloader": ">=0.20.0",
+    "fabric-api": ">=0.164.0"
+  },
+  "breaks": {
+    "qinglan_metal": "*",
+    "vitrail": "*"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "key.category.qinglan_metal.controls": "清岚 · Metal 光影",
+  "key.qinglan_metal.toggle": "开关光影",
+  "key.qinglan_metal.quality": "切换画质",
+  "qinglan_metal.off": "清岚光影已关闭 · Metal 渲染保持启用",
+  "qinglan_metal.natural": "清岚 Metal · 自然",
+  "qinglan_metal.fast": "清岚 Metal · 流畅",
+  "qinglan_metal.unavailable": "清岚光影未启动，请查看 logs/latest.log",
+  "key.qinglan_metal.metalfx": "切换 MetalFX 超分辨率",
+  "qinglan_metal.fx.0": "原生分辨率",
+  "qinglan_metal.fx.1": "MetalFX 空间超分 · 75%",
+  "qinglan_metal.fx.2": "MetalFX 时域超分 · 67%"
+}

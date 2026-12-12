@@ -1,0 +1,4 @@
+1.2.0 0cb760dae1fbdf0b74ab13bdeab46ccb41ab3e70154425481deecba3a8e8c709
+1.2.1 60eac24c50dd5fe7aad4393333b8e6606881c0dd1f1d47b7f9d32ebab3434df5
+Unchanged programs 134
+Restored program minecraft:core/item|minecraft:core/item|{ALPHA_CUTOUT=0.1}|[GLINT]|[VertexFormat[Position, Color, UV0, UV1, UV2, Normal], null, null, null, null, null, null, null, null, null, null, null, null, null, null, null]|0

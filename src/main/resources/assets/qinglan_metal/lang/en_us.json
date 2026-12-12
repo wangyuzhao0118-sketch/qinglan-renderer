@@ -1,0 +1,13 @@
+{
+  "key.category.qinglan_metal.controls": "Qinglan · Metal",
+  "key.qinglan_metal.toggle": "Toggle lighting",
+  "key.qinglan_metal.quality": "Switch quality preset",
+  "qinglan_metal.off": "Lighting off · Metal renderer active",
+  "qinglan_metal.natural": "Qinglan Metal · Natural",
+  "qinglan_metal.fast": "Qinglan Metal · Fast",
+  "qinglan_metal.unavailable": "Qinglan lighting unavailable. See logs/latest.log",
+  "key.qinglan_metal.metalfx": "Cycle MetalFX upscaling",
+  "qinglan_metal.fx.0": "Native resolution",
+  "qinglan_metal.fx.1": "MetalFX Spatial · 75%",
+  "qinglan_metal.fx.2": "MetalFX Temporal · 67%"
+}

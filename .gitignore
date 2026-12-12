@@ -1,0 +1,26 @@
+# Output may include resources generated from a local Minecraft installation.
+/build/
+/dist/
+/release/
+*.jar
+*.dylib
+*.class
+*.pyc
+__pycache__/
+.DS_Store
+*.log
+*.zip
+*.key
+.env*
+/run/
+/logs/
+/saves/
+/crash-reports/
+
+# Locally captured full-resolution runs and test metadata.
+/preview/
+/validation/*
+!/validation/installed.txt
+!/validation/oit.txt
+!/validation/metal-check.txt
+!/validation/item-variant.txt

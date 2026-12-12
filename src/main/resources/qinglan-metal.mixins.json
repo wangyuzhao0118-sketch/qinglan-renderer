@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "package": "dev.qinglan.metal.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": [
+    "ApiMixin",
+    "ClientMixin",
+    "LibrariesMixin",
+    "OptionsMixin",
+    "BlocksMixin",
+    "OutlineMixin",
+    "WorldMixin"
+  ],
+  "injectors": {"defaultRequire": 1}
+}

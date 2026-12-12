@@ -1,0 +1,17 @@
+[QinglanMetal] Apple M6 | MSL 3.1 | 4 compute pipelines + framebuffer fetch
+MetalFX on Apple M6: spatial 1, temporal 1, temporal range 1.00 to 3.00, frame interpolation 1
+257x145 RGBA 73 101 65 204, completions 1
+320x180 RGBA 70 123 78 204, completions 2
+320x180 RGBA 70 123 78 204, completions 3
+3840x2160 RGBA 73 101 65 204, completions 4
+PASS partial atlas clear
+EDGE frames=128 peakCoverageStep=0.004226 maxStepBlocks=0.000557 reverseSteps=0 reverseSum=0.000000 travel=0.070331
+SHIFT xyz=(16,16,-16) maxCoverageDelta=0.000000
+FAR pass=0 64=0.00 96=1.00 128(leaf)=0.65 160=1.00 192=0.00
+FAR pass=1 64=0.00 96=1.00 128(leaf)=0.65 160=1.00 192=0.00
+FAR pass=2 64=0.00 96=0.00 128(leaf)=0.00 160=0.00 192=0.00
+LOW_SUN origin=0 post=1.000000 open=0.000000
+PASS near/far blend at 257 distances from 8 to 72 blocks
+LOW_SUN origin=16 post=1.000000 open=0.000000
+PASS near/far blend at 257 distances from 8 to 72 blocks
+PASS native Metal: solid/leaf depths, negative coordinates, odd size, resize, color and alpha, command completion

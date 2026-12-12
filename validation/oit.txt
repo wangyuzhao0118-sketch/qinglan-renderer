@@ -1,0 +1,17 @@
+PASS Fabric/RenderPearl, native Metal, creative inventory, natural/fast, off/on, resize, weather, dimensions, HUD, settings, resource reload, near and distant shadows and MetalFX.
+GPU=Apple M6, draws=6124558, passes=84783, presents=5058, completed=5058/5058, translationLibraries=[]
+GPU completed 4304 of 4305 frames at sample, 24 captures.
+DISTANCE_TEST z=96 addedLumaContrast=55.78
+DISTANCE_TEST z=128 addedLumaContrast=54.53
+DISTANCE_TEST z=160 addedLumaContrast=46.41
+MetalFX spatial 458/458, temporal 1539/1539, actor draws 7082, solar updates 182
+INVENTORY_TEST tabs=14 pages=101 items=4191 foilSlots=210
+FX_TEST mode=0 1920x1200 -> 1920x1200 medianGPU=3.951708ms p95=7.547541ms completed=0
+FX_TEST mode=1 1440x900 -> 1920x1200 medianGPU=3.844166ms p95=7.091541ms completed=144
+FX_TEST mode=2 1280x800 -> 1920x1200 medianGPU=4.7075ms p95=7.256541ms completed=144
+ACTOR_TEST draws=290
+BLOCK_TEST updates=1
+SUN_TEST updates=15
+PAN_TEST frames=104 ticks=38
+Metal renderer shutdown, GPU=Apple M6, draws=6124853, passes=84999, presents=5086, completed=5087/5087, translationLibraries=[]
+Metal shutdown, 4305 frames submitted, 4305 completed

@@ -1,5 +1,7 @@
 # 清岚 · Metal Renderer 1.2.1
 
+> ✨ **许愿使编程** · 本项目的代码由 GPT 完成。我负责许愿，偶尔也负责把创造背包点崩。😂
+
 适用于 Apple Silicon Mac 上的 Minecraft Java 版 26.3。这个 Fabric 客户端模组接管 RenderPearl 图形后端，并包含清岚光影。游戏仍使用原来的世界、逻辑、网络、声音和存档格式。
 
 ## 安装

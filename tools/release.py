@@ -37,11 +37,14 @@ def main():
         setup = tmp / SETUP
         with zipfile.ZipFile(mod) as original, zipfile.ZipFile(setup, 'w', zipfile.ZIP_DEFLATED) as out:
             out.writestr('META-INF/MANIFEST.MF', 'Manifest-Version: 1.0\r\nMain-Class: Setup\r\n\r\n')
+            if original.read('LICENSE') != (ROOT / 'LICENSE').read_bytes():
+                raise ValueError('Rebuild the mod with the current license before packaging')
+            out.writestr('LICENSE', original.read('LICENSE'))
             out.writestr('package-info.txt', f'{NAME}\n{client.stat().st_size}\n')
             out.write(dependencies, dependencies.name)
             for entry in sorted(classes.rglob('*.class')):
                 out.write(entry, entry.relative_to(classes))
-            resources = {'fabric.mod.json', 'qinglan-metal.mixins.json', 'metal/Motion.metal',
+            resources = {'LICENSE', 'fabric.mod.json', 'qinglan-metal.mixins.json', 'metal/Motion.metal',
                          'metal/Qinglan.metal', 'metal/libQinglanMetal.dylib',
                          'assets/qinglan_metal/lang/en_us.json', 'assets/qinglan_metal/lang/zh_cn.json'}
             for name in original.namelist():

@@ -61,6 +61,7 @@ def main():
     with tempfile.TemporaryDirectory(dir=BUILD) as tmp:
         classes = Path(tmp) / 'classes'
         shutil.copytree(src / 'resources', classes)
+        shutil.copy2(ROOT / 'LICENSE', classes / 'LICENSE')
         from bake import bake
         shutil.copy2(bake(), classes / "metal/vanilla.json")
         compile_java(src / 'java', classes)

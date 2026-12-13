@@ -111,6 +111,8 @@ The local mod is written to `dist/`. The public packager and SHA-256 checksum go
 
 The optional integration test needs an active macOS graphics session and a disposable 26.3 test world. Set `QINGLAN_TEST_WORLD` to a world directory containing `level.dat` before running `python3 tools/smoke.py --validate --oit`. It works in a local copy under `build/smoke`. The test changes blocks, teleports the test player and takes screenshots. See [validation](VALIDATION.md) for test conditions.
 
----
+## 许可证
+
+清岚的原创代码和文档采用 [MIT 许可证](LICENSE)，包括已发布的 v1.2.1。Minecraft 的游戏文件、原版着色器及其转换产物和其他第三方内容仍适用各自的许可条款。
 
 本项目由社区独立开发，与 Mojang 或 Microsoft 无隶属关系。
